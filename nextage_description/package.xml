@@ -1,22 +1,21 @@
 <?xml version="1.0"?>
-<package>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
   <name>nextage_description</name>
   <version>0.8.6</version>
-  <description>As a part of rtmros_nextage package that is a ROS interface for <a href = "http://nextage.kawada.jp/en/">Nextage</a> dual-armed robot from Kawada Robotics Inc, this package provides its 3D model that can be used in simulation and <a href = "http://ros.org/wiki/moveit">MoveIt!</a>-based motion planning tasks.
-  </description>
-  <maintainer email="k-okada@jsk.t.u-tokyo.ac.jp">Kei Okada</maintainer>
-  <maintainer email="dev@opensource-robotics.tokyo.jp">TORK</maintainer>
+  <description>As a part of rtmros_nextage package that is a ROS2 interface for <a href = "http://nextage.kawada.jp/en/">Nextage</a> dual-armed robot from Kawada Robotics Inc, this package provides its 3D model that can be used in simulation and <a href = "http://ros.org/wiki/moveit">MoveIt!</a>-based motion planning tasks.</description>
+  <maintainer email="tsubaki@jsk.t.u-tokyo.ac.jp">Michitoshi Tsubaki</maintainer>
   <author>Kei Okada</author>
   <author>Isaac Isao Saito</author>
   <author email="w.yasuda@opensource-robotics.tokyo.jp">Wataru Yasuda</author>
   <license>BSD</license>
-  <url type="website">http://ros.org/wiki/nextage_description</url>
-  <url type="bugtracker">https://github.com/tork-a/rtmros_nextage/issues</url>
-  <url type="repository">https://github.com/tork-a/rtmros_nextage</url>
 
-  <buildtool_depend>catkin</buildtool_depend>
-  <build_depend>urdf</build_depend>
-  <run_depend>urdf</run_depend>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>joint_state_topic_hardware_interface</exec_depend>
+  <exec_depend>urdf</exec_depend>
+  <exec_depend>xacro</exec_depend>
 
-  <export/>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
 </package>
